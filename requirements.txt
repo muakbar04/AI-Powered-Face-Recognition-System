@@ -1,0 +1,23 @@
+# Core Frameworks
+streamlit
+tensorflow>=2.10.0
+tf-keras
+setuptools<70.0.0
+
+# Computer Vision & AI
+opencv-python
+deepface
+mtcnn
+deep-sort-realtime
+Pillow
+torch
+torchvision
+
+# Data Handling & Excel
+pandas
+numpy
+openpyxl
+scikit-learn
+
+# Utilities
+tqdm
