@@ -38,10 +38,10 @@ Ensure you have Python 3.8 or higher installed. If you plan to use GPU accelerat
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/muakbar04/AI-Powered-Face-Recognition-System.git](https://github.com/muakbar04/AI-Powered-Face-Recognition-System.git)
+   git clone https://github.com/muakbar04/AI-Powered-Face-Recognition-System.git
    cd AI-Powered-Face-Recognition-System
 
-```
+
 
 2. **Create a virtual environment (Recommended):**
 ```bash
