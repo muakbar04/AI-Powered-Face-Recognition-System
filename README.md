@@ -1,4 +1,3 @@
-```markdown
 # AI-Powered Face Recognition System 🤖📷
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -42,7 +41,7 @@ Ensure you have Python 3.8 or higher installed. If you plan to use GPU accelerat
    git clone https://github.com/muakbar04/AI-Powered-Face-Recognition-System.git
    cd AI-Powered-Face-Recognition-System
 
-```
+   ```
 
 2. **Create a virtual environment (Recommended):**
 ```bash
